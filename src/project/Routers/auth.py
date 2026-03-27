@@ -16,7 +16,6 @@ router = APIRouter(
     prefix="/auth",
     tags=["auth"]
 )
-
 # openssl rand -hex 32 i use this code for generate this
 SECRET_KEY = os.environ.get(
     'SECRET_KEY',
